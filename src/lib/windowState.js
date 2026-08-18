@@ -6,7 +6,7 @@ const jetpack = require('fs-jetpack');
 const checkState = require('./checkState');
 const saveState = require('./saveState');
 
-const stateFile = path.join(electron.app.getPath('appData'), electron.app.getName(), 'windowStates.json');
+const stateFile = path.join(electron.app.getPath('appData'), electron.app.name, 'windowStates.json');
 
 
 module.exports = class WindowStateManager {
