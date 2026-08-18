@@ -10,7 +10,7 @@ var baseStub = {
 				return utils.getAppDataPath();
 			}
 		},
-		getName: () => {
+		name: () => {
 			return utils.getManifestData().name
 		},
 	}
